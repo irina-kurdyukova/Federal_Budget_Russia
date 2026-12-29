@@ -1,0 +1,30 @@
+# Архивные материалы
+Federal_Budget_Russia_processed_Archive/
+Raw_Data_Archive/
+data_extraction_archive.ipynb
+federal_budget_analysis_full.ipynb
+
+# Временные файлы Python и Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Виртуальные окружения
+.venv/
+venv/
+
+# Локальные настройки и конфиденциальные данные
+.env
+.vscode/
+
+# Системные файлы
+Thumbs.db
+.DS_Store
+# Архивы исходных документов
+Raw_Data/*.zip
+# Объёмные первичные документы
+Raw_Data/**/*.zip
+Raw_Data/**/*.pdf
+Raw_Data/**/*.html
+Processed_Data/federal_budget_year_tables.zip
+Raw_Data/**/*.png

@@ -1,0 +1,16 @@
+﻿year,outpatient_organizations_total,outpatient_organizations_state,capacity_thousand_visits_per_shift_total,capacity_thousand_visits_per_shift_state,source,source_url
+2010,15732,12173,3685.0,3420.7,Rosstat Healthcare in Russia 2015 tables 3.7 and 3.8,https://psychiatr.ru/download/2555?name=zdrav15.pdf&view=1#page=95
+2011,16262,12270,3728.0,3426.0,Rosstat Healthcare in Russia 2015 tables 3.7 and 3.8,https://psychiatr.ru/download/2555?name=zdrav15.pdf&view=1#page=95
+2012,16537,12029,3780.0,3445.9,Rosstat Healthcare in Russia 2015 tables 3.7 and 3.8,https://psychiatr.ru/download/2555?name=zdrav15.pdf&view=1#page=95
+2013,16461,11841,3799.0,3452.6,Rosstat Healthcare in Russia 2017 tables 3.9 and 3.10,https://rosstat.gov.ru/free_doc/doc_2017/zdrav17.pdf#page=96
+2014,17106,12328,3858.0,3491.5,Rosstat Healthcare in Russia 2017 tables 3.9 and 3.10,https://rosstat.gov.ru/free_doc/doc_2017/zdrav17.pdf#page=96
+2015,18564,13985,3861.0,3492.9,Rosstat Healthcare in Russia 2025 tables 3.9 and 3.10,https://www.rosstat.gov.ru/storage/mediabank/Zdravooxran_2025.pdf#page=93
+2016,19126,14117,3914.0,3500.0,Rosstat Healthcare in Russia 2019 tables 3.9 and 3.10,https://rosstat.gov.ru/storage/mediabank/Zdravoohran-2019.pdf#page=97
+2017,20217,14465,3967.0,3518.0,Rosstat Healthcare in Russia 2019 tables 3.9 and 3.10,https://rosstat.gov.ru/storage/mediabank/Zdravoohran-2019.pdf#page=97
+2018,20228,14424,3998.0,3529.0,Rosstat Healthcare in Russia 2019 tables 3.9 and 3.10,https://rosstat.gov.ru/storage/mediabank/Zdravoohran-2019.pdf#page=97
+2019,21216,14514,4072.0,3541.8,Rosstat Healthcare in Russia 2023 tables 3.9 and 3.10,https://rosstat.gov.ru/storage/mediabank/Zdravoohran-2023.pdf#page=105
+2020,22891,14549,4147.0,3559.1,Rosstat Healthcare in Russia 2025 tables 3.9 and 3.10,https://www.rosstat.gov.ru/storage/mediabank/Zdravooxran_2025.pdf#page=93
+2021,21616,14539,4253.0,3581.2,Rosstat Healthcare in Russia 2025 tables 3.9 and 3.10,https://www.rosstat.gov.ru/storage/mediabank/Zdravooxran_2025.pdf#page=93
+2022,22146,14703,4380.0,3584.5,Rosstat Healthcare in Russia 2025 tables 3.9 and 3.10,https://www.rosstat.gov.ru/storage/mediabank/Zdravooxran_2025.pdf#page=93
+2023,22719,15001,4451.0,3643.4,Rosstat Healthcare in Russia 2025 tables 3.9 and 3.10,https://www.rosstat.gov.ru/storage/mediabank/Zdravooxran_2025.pdf#page=93
+2024,23087,14978,4670.0,3627.2,Rosstat Healthcare in Russia 2025 tables 3.9 and 3.10,https://www.rosstat.gov.ru/storage/mediabank/Zdravooxran_2025.pdf#page=93

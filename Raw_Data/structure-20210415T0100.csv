@@ -1,0 +1,52 @@
+﻿field name,english description,russian description,format
+Год,Year,Год,integer
+Квартал,Quarter,Квартал,integer
+"Доходы, всего","Income, total","Доходы, всего",integer
+Нефтегазовые доходы,Oil and gas revenues,Нефтегазовые доходы,integer
+Ненефтегазовые доходы,Non-oil revenues,Ненефтегазовые доходы,integer
+"Ненефтегазовые доходы, связанные с внутренним производством",Non-oil revenues related to domestic production,"Ненефтегазовые доходы, связанные с внутренним производством",integer
+Ненефтегазовые доходы - НДС (внутренний),Non-oil revenues - VAT (internal),Ненефтегазовые доходы - НДС (внутрений),integer
+Ненефтегазовые доходы - Акцизы,Non-oil revenues - Excises,Ненефтегазовые доходы - Акцизы,integer
+Ненефтегазовые доходы - Налог на прибыль,Non-oil-gas incomes-Profits tax,Ненефтегазовые доходы - Налог на прибыль,integer
+Ненефтегазовые доходы - Налог на доходы физических лиц,Non-oil-gas incomes-Personal Income Tax,Ненефтегазовые доходы - Налог на доходы физических лиц,integer
+"Доходы, связанные с импортом",Income related to imports,"Доходы, связанные с импортом",integer
+"Доходы, связанные с импортом - НДС на ввозимые товары",Income related to imports - VAT on imported goods,"Доходы, связанные с импортом - НДС на ввозимые товары",integer
+"Доходы, связанные с импортом - Акцизы на ввозимые товары",Income related to imports - Excises on imported goods,"Доходы, связанные с импортом - Акцизы на ввозимые товары",integer
+"Доходы, связанные с импортом - Ввозные пошлины",Income related to imports - Import duties,"Доходы, связанные с импортом - Ввозные пошлины",integer
+Прочие доходы,Other income,Прочие доходы,integer
+"Расходы, всего","Expenses, total","Расходы, всего",integer
+Расходы на общегосударственные вопросы,Expenses for national issues,Расходы на общегосударственные вопросы,integer
+Расходы на национальную оборону,Expenditures on national defense,Расходы на национальную оборону,integer
+Расходы на национальную безопасность и правоохранительную деятельность,Expenditures on national security and law enforcement activities,Расходы на национальную безопасность и правоохранительную деятельность,integer
+Расходы на национальную экономику,Expenditures on the national economy,Расходы на национальную экономику,integer
+Расходы на жилищно-коммунальное хозяйство,Expenses for housing and communal services,Расходы на жилищно-коммунальное хозяйство,integer
+Расходы на охрану окружающей среды,Expenditure on environmental protection,Расходы на охрану окружающей среды,integer
+Расходы на образование,Expenditure on education,Расходы на образование,integer
+"Расходы на культуру, кинематографию","Expenses on culture, cinematography","Расходы на культуру, кинематографию",integer
+Расходы на здравоохранение,Expenditure on health care,Расходы на здравоохранение,integer
+Расходы на социальную политику,Expenses for social policy,Расходы на социальную политику,integer
+Расходы на физическую культуру и спорт,Expenses for physical culture and sports,Расходы на физическую культуру и спорт,integer
+Расходы на средства массовой информации,Expenditure on the media,Расходы на средства массовой информации,integer
+Расходы на обслуживание государственного и муниципального долга,Expenses for servicing state and municipal debt,Расходы на обслуживание государственного и муниципального долга,integer
+Расходы на межбюджетные трансферты общего характера бюджетам бюджетной системы Российской Федерации,Expenses for interbudgetary transfers of a general nature of the budget of the budgetary system of the Russian Federation,Расходы на межбюджетные трансферты общего характера бюджетам бюджетной системы Российской Федерации,integer
+Дефицит (-)/Профицит (+),Deficiency (-) / Surplus (+),Дефицит (-)/Профицит (+),integer
+Ненефтегазовый дефицит,Non-oil and gas deficit,Ненефтегазовый дефицит,integer
+Источники финансирования дефицита федерального бюджета - всего,Sources of financing the federal budget deficit - total,Источники финансирования дефицита федерального бюджета - всего,integer
+Источники внутреннего финансирования дефицита,Sources of domestic financing of the deficit,Источники внутреннего финансирования дефицита,integer
+Источники внутреннего финансирования дефицита (без учета изменения остатков на счетах),Sources of internal financing of the deficit (excluding changes in balances on the accounts),Источники внутреннего финансирования дефицита (без учета изменения остатков на счетах),integer
+Сальдо внутреннего долга:,Balance of internal debt:,Сальдо внутреннего долга:,integer
+Привлечение,Attraction,Привлечение,integer
+Погашение государственного внутреннего долга,Repayment of public debt,Погашение государственного внутреннего долга,integer
+Бюджетные кредиты:,Budget loans:,Бюджетные кредиты:,integer
+Предоставление кредитов,Providing loans,Предоставление кредитов,integer
+Возврат кредитов,Return of loans,Возврат кредитов,integer
+"Поступления от продажи акций и земельных участков, находящихся в государственной собственности",Proceeds from the sale of state-owned shares and land,"Поступления от продажи акций и земельных участков, находящихся в государственной собственности",integer
+Курсовая разница,Exchange rate difference,Курсовая разница,integer
+Изменение остатков на счетах ,Change in account balances,Изменение остатков на счетах ,integer
+Прочие источники внутреннего финансирования дефицита,Other sources of domestic deficit financing,Прочие источники внутреннего финансирования дефицита,integer
+Источники внешнего  финансирования дефицита,Sources of external financing of the deficit,Источники внешнего  финансирования дефицита,integer
+Привлечение кредитов и размещение ценных бумаг,Attraction of loans and placement of securities,Привлечение кредитов и размещение ценных бумаг,integer
+Погашение внешнего долга,Repayment of external debt,Погашение внешнего долга,integer
+Другие источники внешнего финансирования,Other sources of near financing,Другие источники внешнего финансирования,integer
+Код разреза,Cut code,Код разреза,string
+Код признака,Feature Code,Код признака,integer

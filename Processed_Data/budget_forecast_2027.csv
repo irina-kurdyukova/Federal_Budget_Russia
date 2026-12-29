@@ -1,0 +1,10 @@
+year,indicator,indicator_name,amount
+2027,revenue_total,Доходы всего,43297.2
+2027,expense_total,Расходы всего,48740.4
+2027,deficit,Дефицит бюджета,5443.2
+2027,oil_gas_revenue,Нефтегазовые доходы,7003.5
+2027,vat_domestic,Внутренний НДС,14504.1607
+2027,vat_import,Импортный НДС,5498.8083
+2027,vat_total,НДС всего,20002.969
+2027,profit_tax_total,Налог на прибыль всего,4595.2638
+2027,profit_tax_standard,Налог на прибыль по основной ставке,2787.064
